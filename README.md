@@ -6,7 +6,6 @@
 [![CSS3](https://img.shields.io/badge/CSS3-6B728E?style=for-the-badge&logo=css3&logoColor=white)](https://en.wikipedia.org/wiki/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-404258?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-474E68?style=for-the-badge)](LICENSE)
-[![Academic](https://img.shields.io/badge/APC-WEBPROG%20Activity%204-50577A?style=for-the-badge)](https://www.apc.edu.ph/)
 
 > **Live Website:** [https://blupizarra.github.io/Shadecoded-Bootstrap/](https://blupizarra.github.io/Shadecoded-Bootstrap/)
 
