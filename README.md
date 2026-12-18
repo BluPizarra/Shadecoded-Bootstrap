@@ -1,11 +1,11 @@
 # Shadecoded - Bootstrap Edition
 
-[![Live Website](https://img.shields.io/badge/Live%20Website-GitHub%20Pages-404258?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/Shadecoded-Bootstrap/)
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-474E68?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
-[![HTML5](https://img.shields.io/badge/HTML5-50577A?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML5)
-[![CSS3](https://img.shields.io/badge/CSS3-6B728E?style=for-the-badge&logo=css3&logoColor=white)](https://en.wikipedia.org/wiki/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-404258?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![License: MIT](https://img.shields.io/badge/License-MIT-474E68?style=for-the-badge)](LICENSE)
+[![Live Website](https://img.shields.io/badge/Live%20Website-GitHub%20Pages-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://blupizarra.github.io/Shadecoded-Bootstrap/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-141414?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-242424?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML5)
+[![CSS3](https://img.shields.io/badge/CSS3-333333?style=for-the-badge&logo=css3&logoColor=white)](https://en.wikipedia.org/wiki/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License: MIT](https://img.shields.io/badge/License-MIT-141414?style=for-the-badge)](LICENSE)
 
 > **Live Website:** [https://blupizarra.github.io/Shadecoded-Bootstrap/](https://blupizarra.github.io/Shadecoded-Bootstrap/)
 
